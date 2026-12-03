@@ -7,12 +7,12 @@ dependencies:
   version: 1.17.0-rc.8
 - name: onecx-product-store-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.13.0-rc.8
+  version: 1.13.0-rc.9
 - name: onecx-product-store-operator
   repository: oci://ghcr.io/onecx/charts
-  version: 1.12.0-rc.8
+  version: 1.12.0-rc.9
 - name: onecx-product-store-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.13
-digest: sha256:4e5102a58067c68812c3e52cee52232fb94e8d04899991750d56a51b7c21407f
-generated: "2026-12-03T12:27:37.693175051Z"
+digest: sha256:bf769bed6f7bd9d7fe8a74a0bc79dfcc9b9164e152e1c22a40dd102f5ea8a552
+generated: "2026-12-03T16:53:06.363654798Z"
