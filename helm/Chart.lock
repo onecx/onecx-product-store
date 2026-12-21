@@ -13,6 +13,6 @@ dependencies:
   version: 1.12.0-rc.13
 - name: onecx-product-store-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.14.0-rc.16
-digest: sha256:d92665215899b20b2d27d440aaf35bd5cd44663d1100852ffea8564ba50f2e97
-generated: "2026-12-19T13:03:59.830085878Z"
+  version: 1.14.0-rc.17
+digest: sha256:b4aae7c978ff512dcf4417c9c8758deb128c66621a4d7d84a287587a5a0f5d39
+generated: "2026-12-21T06:22:31.330332486Z"
